@@ -17,3 +17,8 @@
   * https://op.europa.eu/en/web/eu-vocabularies/at-dataset/-/resource/dataset/data-theme
 * English: http://publications.europa.eu/resource/cellar/dca1f05f-261c-11e8-ac73-01aa75ed71a1.0001.04/DOC_6
 * German: http://publications.europa.eu/resource/cellar/dca1f05f-261c-11e8-ac73-01aa75ed71a1.0001.04/DOC_4
+
+## Eurovoc
+
+* https://en.wikipedia.org/wiki/Eurovoc
+* https://eur-lex.europa.eu/browse/eurovoc.html
