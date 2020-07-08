@@ -20,5 +20,6 @@
 
 ## Eurovoc
 
-* https://en.wikipedia.org/wiki/Eurovoc
-* https://eur-lex.europa.eu/browse/eurovoc.html
+* Download (e.g. SKOS): https://op.europa.eu/en/web/eu-vocabularies/th-dataset/-/resource/dataset/eurovoc
+* Wikipedia description: https://en.wikipedia.org/wiki/Eurovoc
+* Browse: https://eur-lex.europa.eu/browse/eurovoc.html
